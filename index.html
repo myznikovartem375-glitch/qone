@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050505">
+  <meta name="description" content="Qone is a real-time social map for friends, live events, and the moments happening around you. Join the iOS beta on TestFlight.">
+  <title>Qone — Find your people. Follow the moment.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Qone home">
+      <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+        <path d="M35.5 28.2A14.5 14.5 0 1 0 24 38.5" />
+        <circle cx="29.5" cy="34.5" r="3.2" />
+      </svg>
+      <span>Qone</span>
+    </a>
+
+    <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#product">Product</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#carplay">CarPlay</a>
+      <a href="#faq">FAQ</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </nav>
+
+    <a class="button button-small beta-link" href="#beta">Join the beta</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>Find your people.<br><span>Follow the moment.</span></h1>
+        <p>Qone is a live social map for seeing where your friends are, what is happening nearby, and where the night is moving next.</p>
+        <div class="hero-actions">
+          <a class="button beta-link" href="#beta">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.7 12.9c0-2.8 2.3-4.2 2.4-4.3a5.1 5.1 0 0 0-4-2.2c-1.7-.2-3.3 1-4.2 1-.9 0-2.2-1-3.7-1A5.5 5.5 0 0 0 2.5 9c-2 3.5-.5 8.7 1.4 11.4 1 1.3 2 2.8 3.5 2.7 1.4-.1 2-1 3.7-1s2.2 1 3.7 1c1.5 0 2.5-1.4 3.4-2.7a12 12 0 0 0 1.6-3.3 4.9 4.9 0 0 1-3.1-4.2ZM14 4.6A5 5 0 0 0 15.2 1a5.1 5.1 0 0 0-3.4 1.7 4.7 4.7 0 0 0-1.2 3.5A4.3 4.3 0 0 0 14 4.6Z"/></svg>
+            Join the beta
+          </a>
+          <a class="text-link" href="#product">See how it works <span>↓</span></a>
+        </div>
+        <p class="beta-note"><span></span> Now testing on iPhone through Apple TestFlight</p>
+      </div>
+
+      <div class="hero-product" aria-label="Qone app preview">
+        <div class="route route-one"></div>
+        <div class="route route-two"></div>
+        <div class="phone phone-back">
+          <img src="assets/event-screen-cars.png" alt="Qone event details with a nighttime car meet" width="853" height="1844" fetchpriority="high">
+        </div>
+        <div class="phone phone-front">
+          <img src="assets/live-radar-hq.jpg" alt="Qone live friends and events map" width="854" height="2156" fetchpriority="high">
+        </div>
+        <div class="map-pulse pulse-one"></div>
+        <div class="map-pulse pulse-two"></div>
+      </div>
+    </section>
+
+    <section class="signal-strip" aria-label="Qone capabilities">
+      <span>Live friends</span>
+      <i></i>
+      <span>Nearby events</span>
+      <i></i>
+      <span>Private by design</span>
+      <i></i>
+      <span>Convoy navigation</span>
+    </section>
+
+    <section class="product section" id="product">
+      <div class="section-copy">
+        <p class="section-number">01 / LIVE RADAR</p>
+        <h2>Your city,<br>alive right now.</h2>
+        <p>Open Qone and instantly understand the energy around you. See friends, meetups, cruises, drops, and live activity on one moving map.</p>
+      </div>
+      <div class="radar-stage">
+        <img src="assets/radar-overview-hq.jpg?v=2" alt="Qone Live Radar interface" width="1706" height="1532" loading="lazy" decoding="async">
+        <div class="floating-label label-live"><span></span> Live radar</div>
+        <div class="floating-label label-event">🔥 Popping off</div>
+      </div>
+    </section>
+
+    <section class="privacy section" id="privacy">
+      <div class="privacy-media">
+        <div class="privacy-phone">
+          <img src="assets/privacy-modes.jpeg" alt="Qone location privacy modes" width="709" height="1536" loading="lazy" decoding="async">
+        </div>
+        <div class="privacy-orbit orbit-a"></div>
+        <div class="privacy-orbit orbit-b"></div>
+      </div>
+      <div class="section-copy">
+        <p class="section-number">02 / YOUR LOCATION</p>
+        <h2>Share the moment.<br>Not your privacy.</h2>
+        <p>You choose how you appear on the map. Stay exact, blur your position, freeze your pin, or disappear completely.</p>
+        <ul class="mode-list">
+          <li><span class="mode-icon live"></span><strong>Live</strong><small>Real-time location</small></li>
+          <li><span class="mode-icon blurred"></span><strong>Blurred</strong><small>Approximate area</small></li>
+          <li><span class="mode-icon frozen"></span><strong>Frozen</strong><small>Pin stays in place</small></li>
+          <li><span class="mode-icon invisible"></span><strong>Invisible</strong><small>Off the map</small></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="vibe section">
+      <div class="section-copy">
+        <p class="section-number">03 / VIBE CHECK</p>
+        <h2>Know the energy<br>before you arrive.</h2>
+        <p>People at the event can rate the vibe anonymously, so everyone else knows whether it is quiet, active, packed, or absolute fire.</p>
+        <div class="vibe-scale" aria-label="Vibe level: Absolute fire">
+          <div class="vibe-emoji">🔥</div>
+          <div>
+            <strong>Absolute fire</strong>
+            <div class="scale-track"><span></span><b></b></div>
+            <div class="scale-labels"><small>dead</small><small>chill</small><small>heat</small><small>fire</small></div>
+          </div>
+        </div>
+      </div>
+      <div class="vibe-phone">
+        <img src="assets/vibe-voting.jpeg" alt="Qone anonymous vibe voting screen" width="709" height="1536" loading="lazy" decoding="async">
+      </div>
+    </section>
+
+    <section class="carplay section" id="carplay">
+      <div class="carplay-heading">
+        <div>
+          <p class="section-number">04 / QONE ON THE ROAD</p>
+          <h2>Move together.<br>Arrive together.</h2>
+        </div>
+        <p>Convoy mode keeps the group connected while everyone drives. Follow the host, see the destination, and get there without losing the crew.</p>
+      </div>
+      <div class="carplay-frame">
+        <img src="assets/carplay-convoy.png" alt="Qone convoy navigation on CarPlay" width="1043" height="365" loading="lazy" decoding="async">
+      </div>
+    </section>
+
+    <section class="beta section" id="beta">
+      <div class="beta-card">
+        <div class="beta-copy">
+          <p class="section-number">PRIVATE BETA</p>
+          <h2>Be there before<br>everyone else.</h2>
+          <p>Qone is currently in beta testing on iPhone. Join through Apple TestFlight and help shape what comes next.</p>
+          <a class="button button-light beta-link" href="#" data-testflight-link>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.7 12.9c0-2.8 2.3-4.2 2.4-4.3a5.1 5.1 0 0 0-4-2.2c-1.7-.2-3.3 1-4.2 1-.9 0-2.2-1-3.7-1A5.5 5.5 0 0 0 2.5 9c-2 3.5-.5 8.7 1.4 11.4 1 1.3 2 2.8 3.5 2.7 1.4-.1 2-1 3.7-1s2.2 1 3.7 1c1.5 0 2.5-1.4 3.4-2.7a12 12 0 0 0 1.6-3.3 4.9 4.9 0 0 1-3.1-4.2ZM14 4.6A5 5 0 0 0 15.2 1a5.1 5.1 0 0 0-3.4 1.7 4.7 4.7 0 0 0-1.2 3.5A4.3 4.3 0 0 0 14 4.6Z"/></svg>
+            Get Qone on TestFlight
+          </a>
+          <p class="testflight-help">Requires the free TestFlight app from Apple.</p>
+          <a class="beta-privacy-link" href="privacy.html">Read the Privacy Policy</a>
+        </div>
+        <ol class="beta-steps">
+          <li><span>1</span><div><strong>Install TestFlight</strong><small>Download Apple’s beta-testing app.</small></div></li>
+          <li><span>2</span><div><strong>Open the Qone invite</strong><small>Tap the button to accept your invitation.</small></div></li>
+          <li><span>3</span><div><strong>Start exploring</strong><small>Try Qone and share your feedback.</small></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="faq section" id="faq">
+      <div class="section-copy">
+        <p class="section-number">FAQ</p>
+        <h2>A few things<br>to know.</h2>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>What is Qone?<span>+</span></summary>
+          <p>Qone is a real-time social map that helps you find friends, events, and live activity happening nearby.</p>
+        </details>
+        <details>
+          <summary>How do I join the beta?<span>+</span></summary>
+          <p>Install Apple TestFlight, then use the Qone invite link on this page to accept the beta and install the app.</p>
+        </details>
+        <details>
+          <summary>Can I control who sees my location?<span>+</span></summary>
+          <p>Yes. Qone includes Live, Blurred, Frozen, and Invisible location modes so you remain in control.</p>
+        </details>
+        <details>
+          <summary>Is Qone available on Android?<span>+</span></summary>
+          <p>The current beta is for iPhone through Apple TestFlight.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#top">
+      <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+        <path d="M35.5 28.2A14.5 14.5 0 1 0 24 38.5" />
+        <circle cx="29.5" cy="34.5" r="3.2" />
+      </svg>
+      <span>Qone</span>
+    </a>
+    <p>Find your people. Follow the moment.</p>
+    <div class="footer-links">
+      <a href="mailto:hello@qone.app">Contact</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <span>© 2026 Qone</span>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite">Add your public TestFlight link in <code>script.js</code></div>
+  <script src="script.js"></script>
+</body>
+</html>
